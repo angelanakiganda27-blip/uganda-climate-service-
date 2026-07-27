@@ -1,0 +1,10 @@
+id: uganda-climate-service   # unique identifier for this instance
+name: Uganda Climate Service            # display name shown in the web UI
+
+extent:
+  name: Uganda
+  bbox: [29.476318,-1.504954,35.112305,4.291636]    # [xmin, ymin, xmax, ymax] in WGS84
+  country_code: UGA                   # ISO 3166-1 alpha-3, required for WorldPop
+
+data_dir: ./data
+plugins_dir: ./plugins/
